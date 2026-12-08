@@ -22,8 +22,7 @@ const Entry = ({ label, val }) => (
 )
 
 const Primality = () => {
-  const { region, locale } = useParams()
-  const zone = [region, locale].join('/')
+  const { zone } = useParams()
 
   const primeParts = getNumericDates(zone).map(({ number, id }) => ({ id, num: number, prime: isPrime(number) }))
 
@@ -59,9 +58,9 @@ const GeoRedirect = () => {
 function App() {
   return (
     <div className='App'>
-      <Router basename={'/istodayprime'}>
+      <Router>
         <Switch>
-          <Route path='/:region/:locale' component={Primality} />
+          <Route path='/:zone+' component={Primality} />
           <Route path='/' component={GeoRedirect} />
         </Switch>
         <Footer />

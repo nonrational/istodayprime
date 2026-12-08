@@ -1,5 +1,7 @@
 # is today prime?
 
+Live at <https://is-today-prime.pages.dev>. Cloudflare Pages builds `master` with `pnpm run build` and serves `build/`.
+
 Inspired by [https://www.johndcook.com/blog/2013/11/29/todays-a-prime-day/](https://www.johndcook.com/blog/2013/11/29/todays-a-prime-day/)
 
 > Today’s a prime day. Whether you write the date in American (MMDDYY), European (DDMMYY), or ISO (YYYYMMDD) format, you get a prime. That is, 112913 and 291113 and 20131129 are all prime numbers.
