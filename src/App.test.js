@@ -1,8 +1,11 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import { render, screen } from '@testing-library/react'
+import App from './App'
 
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
-});
+test('answers for the local time zone from the domain root', () => {
+  window.history.pushState({}, '', '/')
+  render(<App />)
+
+  const { timeZone } = Intl.DateTimeFormat().resolvedOptions()
+  expect(window.location.pathname).toBe(`/${timeZone}`)
+  expect(screen.getByRole('heading')).toHaveTextContent(/^(Yup|Nope)\.$/)
+})

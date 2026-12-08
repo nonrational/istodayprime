@@ -59,7 +59,7 @@ const GeoRedirect = () => {
 function App() {
   return (
     <div className='App'>
-      <Router basename={'/istodayprime'}>
+      <Router>
         <Switch>
           <Route path='/:region/:locale' component={Primality} />
           <Route path='/' component={GeoRedirect} />
