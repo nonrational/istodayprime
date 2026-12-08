@@ -1,6 +1,6 @@
 # is today prime?
 
-Live at <https://is-today-prime.pages.dev>. Cloudflare Pages builds `master` with `pnpm run build` and serves `build/`.
+Live at <https://is-today-prime.pages.dev>. Cloudflare Pages builds `main` with `pnpm run build` and serves `build/`.
 
 Inspired by [https://www.johndcook.com/blog/2013/11/29/todays-a-prime-day/](https://www.johndcook.com/blog/2013/11/29/todays-a-prime-day/)
 
