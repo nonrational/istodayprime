@@ -3,4 +3,5 @@ set -euxo pipefail
 
 asdf install
 npm install -g pnpm
+asdf reshim nodejs
 pnpm i
